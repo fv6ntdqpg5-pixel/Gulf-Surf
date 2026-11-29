@@ -1,10 +1,10 @@
-GMZ853-290715-
+GMZ853-291315-
 Coastal waters from Englewood to Tarpon Springs FL out 20 NM-
-155 PM EST Sat Nov 28 2026
+758 PM EST Sat Nov 28 2026
 
-.TONIGHT...Southeast winds 5 to 10 knots. Seas around 2 feet.
-Wave Detail: West 2 feet at 6 seconds and southeast 1 foot at
-2 seconds. Bay and inland waters light chop. 
+.REST OF TONIGHT...Southeast winds 5 to 10 knots. Seas around
+2 feet. Wave Detail: West 2 feet at 6 seconds and southeast
+1 foot at 2 seconds. Bay and inland waters light chop. 
 .SUNDAY...Southeast winds 5 to 10 knots. Seas around 2 feet. Wave
 Detail: West 2 feet at 6 seconds and southeast 1 foot at
 3 seconds. Bay and inland waters light chop. 
@@ -15,15 +15,15 @@ inland waters a moderate chop. Isolated thunderstorms. Scattered
 showers in the evening, then showers after midnight. 
 .MONDAY...Southwest winds 5 to 10 knots, becoming northwest in
 the afternoon. Seas 2 to 3 feet. Wave Detail: West 3 feet at
-7 seconds and southwest 1 foot at 3 seconds. Bay and inland
-waters light chop. Numerous showers, mainly in the morning. 
+8 seconds and south 1 foot at 3 seconds. Bay and inland waters
+light chop. Numerous showers, mainly in the morning. 
 .MONDAY NIGHT...Northeast winds 5 to 10 knots. Seas 2 to 3 feet.
-Wave Detail: West 3 feet at 7 seconds and southeast 1 foot at
-3 seconds. Bay and inland waters light chop. Isolated showers in
+Wave Detail: West 3 feet at 7 seconds and south 1 foot at
+4 seconds. Bay and inland waters light chop. Isolated showers in
 the evening, then scattered showers after midnight. 
 .TUESDAY...Northeast winds 5 to 10 knots. Seas 2 to 3 feet. Wave
-Detail: Northwest 3 feet at 7 seconds and east 1 foot at
-3 seconds. Bay and inland waters light chop. Scattered showers
+Detail: West 3 feet at 7 seconds and southeast 1 foot at
+4 seconds. Bay and inland waters light chop. Scattered showers
 and thunderstorms. 
 .TUESDAY NIGHT...Northeast winds 5 to 10 knots. Seas around
 2 feet. Bay and inland waters light chop. 
