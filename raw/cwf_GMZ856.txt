@@ -1,16 +1,12 @@
-GMZ856-300815-
+GMZ856-301315-
 Coastal waters from Bonita Beach to Englewood FL out 20 NM-
-234 PM EST Sun Nov 29 2026
+733 PM EST Sun Nov 29 2026
 
-.THIS AFTERNOON...East winds 5 to 10 knots. Seas around 2 feet.
-Wave Detail: Southeast 1 foot at 3 seconds and west 1 foot at
-6 seconds. Bay and inland waters light chop. Isolated showers
-late. 
-.TONIGHT...Southeast winds 5 to 10 knots. Seas 1 foot or less.
-Wave Detail: Southeast 1 foot at 3 seconds and west 1 foot at
-5 seconds. Bay and inland waters light chop. Scattered showers
-with isolated thunderstorms in the evening, then numerous showers
-after midnight. 
+.REST OF TONIGHT...Southeast winds 5 to 10 knots, becoming south
+late. Seas 1 foot or less. Wave Detail: Southeast 1 foot at
+3 seconds and west 1 foot at 5 seconds. Bay and inland waters
+light chop. Isolated thunderstorms this evening. Scattered
+showers until early morning, then numerous showers late. 
 .MONDAY...Southwest winds around 5 knots, becoming northwest in
 the afternoon. Seas 1 foot or less. Wave Detail: South 1 foot at
 3 seconds and west 1 foot at 5 seconds. Bay and inland waters
@@ -25,10 +21,15 @@ Detail: Northwest 3 feet at 7 seconds and east 1 foot at
 2 feet. Wave Detail: Northwest 2 feet at 7 seconds and northeast
 1 foot at 3 seconds. Bay and inland waters light chop. 
 .WEDNESDAY...Northeast winds 5 to 10 knots. Seas around 2 feet.
-Bay and inland waters light chop. 
+Wave Detail: Northeast 1 foot at 3 seconds and northwest 1 foot
+at 6 seconds. Bay and inland waters light chop. 
 .WEDNESDAY NIGHT...Northeast winds 5 to 10 knots. Seas 1 foot or
 less. Bay and inland waters light chop. 
 .THURSDAY...East winds 5 to 10 knots. Seas 1 foot or less. Bay
+and inland waters light chop. 
+.THURSDAY NIGHT...East winds 5 to 10 knots. Seas 1 foot or less.
+Bay and inland waters light chop. 
+.FRIDAY...Southeast winds 5 to 10 knots. Seas around 2 feet. Bay
 and inland waters light chop. 
 
 Winds and seas higher in and near thunderstorms.
