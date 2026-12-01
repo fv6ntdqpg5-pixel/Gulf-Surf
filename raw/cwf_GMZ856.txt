@@ -1,35 +1,43 @@
-GMZ856-302115-
+GMZ856-011345-
 Coastal waters from Bonita Beach to Englewood FL out 20 NM-
-324 AM EST Mon Nov 30 2026
+821 PM EST Mon Nov 30 2026
 
-.TODAY...Southeast winds 5 to 10 knots, becoming west this
-afternoon. Seas 1 foot or less. Wave Detail: Southeast 1 foot at
-3 seconds and west 1 foot at 5 seconds. Bay and inland waters
-light chop. Scattered showers until late afternoon. 
-.TONIGHT...North winds 5 to 10 knots. Seas 2 to 3 feet. Wave
-Detail: Northwest 2 feet at 7 seconds and south 1 foot at
-4 seconds. Bay and inland waters light chop. 
+.OVERNIGHT...North winds 5 to 10 knots, becoming northeast late.
+Seas 1 foot or less, then around 2 feet. Wave Detail: Southwest
+1 foot at 4 seconds and west 1 foot at 8 seconds, becoming
+northwest 2 feet at 8 seconds and northeast 1 foot at 2 seconds.
+Bay and inland waters light chop. A slight chance of showers. 
 .TUESDAY...Northeast winds 5 to 10 knots. Seas 2 to 3 feet. Wave
-Detail: Northwest 2 feet at 7 seconds and east 1 foot at
-3 seconds. Bay and inland waters light chop. Scattered showers. 
+Detail: Northwest 2 feet at 7 seconds and northeast 1 foot at
+2 seconds. Bay and inland waters light chop. A chance of showers
+in the morning, then showers likely in the afternoon. 
 .TUESDAY NIGHT...Northeast winds 5 to 10 knots. Seas around
 2 feet. Wave Detail: Northwest 2 feet at 7 seconds and northeast
-1 foot at 2 seconds. Bay and inland waters light chop. A slight
-chance of showers in the evening. 
-.WEDNESDAY...Northeast winds 5 to 10 knots. Seas around 2 feet.
-Wave Detail: Northeast 1 foot at 3 seconds and northwest 1 foot
-at 6 seconds. Bay and inland waters light chop. 
-.WEDNESDAY NIGHT...Northeast winds around 10 knots. Seas 1 foot
-or less, then around 2 feet after midnight. Wave Detail:
-Northeast 1 foot at 2 seconds and northwest 1 foot at 5 seconds,
-becoming east 1 foot at 3 seconds and northwest 1 foot at
-4 seconds. Bay and inland waters light chop. 
+1 foot at 2 seconds. Bay and inland waters light chop. A chance
+of showers in the evening. 
+.WEDNESDAY...Northeast winds 5 to 10 knots. Seas around 2 feet in
+the morning, then 1 foot or less. Wave Detail: North 1 foot at
+4 seconds and west 1 foot at 7 seconds, becoming north 1 foot at
+3 seconds and west 1 foot at 7 seconds. Bay and inland waters
+light chop. 
+.WEDNESDAY NIGHT...Northeast winds 10 to 15 knots. Seas 1 foot or
+less, then around 2 feet after midnight. Wave Detail: North
+1 foot at 3 seconds and west 1 foot at 7 seconds, becoming north
+1 foot at 4 seconds. Bay and inland waters a moderate chop. 
 .THURSDAY...East winds 5 to 10 knots. Seas around 2 feet in the
-morning, then 1 foot or less. Bay and inland waters light chop. 
-.THURSDAY NIGHT...East winds 10 to 15 knots. Seas 1 foot or less.
-Bay and inland waters a moderate chop. 
+morning, then 1 foot or less. Wave Detail: East 1 foot at
+3 seconds. Bay and inland waters light chop. 
+.THURSDAY NIGHT...East winds 5 to 10 knots. Seas 1 foot or less.
+Bay and inland waters light chop. 
 .FRIDAY...East winds around 10 knots, becoming southeast in the
-afternoon. Seas around 2 feet in the morning, then 1 foot or
-less. Bay and inland waters light chop.
+afternoon. Seas 1 foot or less. Bay and inland waters light chop.
+.FRIDAY NIGHT...Southeast winds around 5 knots. Seas 1 foot or
+less. Bay and inland waters smooth. A slight chance of showers
+and thunderstorms. 
+.SATURDAY...Southeast winds around 5 knots, becoming south around
+5 knots in the afternoon. Seas 1 foot or less. Bay and inland
+waters smooth. 
+
+Winds and seas higher in and near thunderstorms.
 
 $$
