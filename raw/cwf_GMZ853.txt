@@ -1,38 +1,40 @@
-GMZ853-021415-
+GMZ853-031215-
 Coastal waters from Englewood to Tarpon Springs FL out 20 NM-
-803 PM EST Tue Dec 1 2026
+653 PM EST Wed Dec 2 2026
 
-.REST OF TONIGHT...North winds 5 to 10 knots. Seas around 2 feet.
-Wave Detail: Northwest 2 feet at 4 seconds and west 2 feet at
-7 seconds. Bay and inland waters light chop. Patchy fog. 
-.WEDNESDAY...Northeast winds 5 to 10 knots. Seas around 2 feet in
-the morning, then 1 foot or less. Wave Detail: North 1 foot at
-4 seconds. Bay and inland waters light chop. 
-.WEDNESDAY NIGHT...Northeast winds 10 to 15 knots. Seas 1 foot or
-less, then around 2 feet after midnight. Wave Detail: North
-1 foot at 3 seconds, becoming east 1 foot at 3 seconds and north
-1 foot at 3 seconds. Bay and inland waters a moderate chop. 
+.OVERNIGHT...Northeast winds 5 to 10 knots. Seas 1 foot or less,
+then around 2 feet. Wave Detail: North 1 foot at 3 seconds,
+becoming east 1 foot at 3 seconds and northwest 1 foot at
+5 seconds. Bay and inland waters light chop. 
 .THURSDAY...East winds 5 to 10 knots. Seas around 2 feet in the
 morning, then 1 foot or less. Wave Detail: East 1 foot at
-3 seconds and north 1 foot at 3 seconds, becoming east 1 foot at
-3 seconds. Bay and inland waters light chop. 
-.THURSDAY NIGHT...East winds 5 to 10 knots, increasing to 10 to
-15 knots after midnight. Seas 1 foot or less. Wave Detail:
-Southeast 1 foot at 4 seconds. Bay and inland waters a moderate
-chop. 
+3 seconds and north 1 foot at 5 seconds, becoming east 1 foot at
+3 seconds. Bay and inland waters light chop. A slight chance of
+showers in the afternoon. 
+.THURSDAY NIGHT...East winds 5 to 10 knots. Seas 1 foot or less.
+Wave Detail: East 1 foot at 3 seconds. Bay and inland waters
+light chop. 
 .FRIDAY...Southeast winds 5 to 10 knots. Seas 1 foot or less.
-Wave Detail: Southeast 1 foot at 4 seconds. Bay and inland waters
-light chop. Isolated showers and thunderstorms in the afternoon. 
+Wave Detail: Southeast 1 foot at 3 seconds and southeast 1 foot
+at 6 seconds. Bay and inland waters light chop. Isolated showers
+and thunderstorms in the afternoon. 
 .FRIDAY NIGHT...Southeast winds around 5 knots. Seas 1 foot or
-less. Bay and inland waters smooth. Isolated showers and
-thunderstorms in the evening. 
-.SATURDAY...Southeast winds around 5 knots, becoming southwest
-around 5 knots in the afternoon. Seas 1 foot or less. Bay and
-inland waters smooth. 
-.SATURDAY NIGHT...North winds around 5 knots, becoming east after
-midnight. Seas 1 foot or less. Bay and inland waters light chop. 
-.SUNDAY...Southeast winds 5 to 10 knots, becoming south in the
-afternoon. Seas 1 foot or less. Bay and inland waters light chop.
+less. Wave Detail: South 1 foot at 4 seconds. Bay and inland
+waters smooth. Scattered showers, mainly in the evening. 
+.SATURDAY...East winds around 5 knots, becoming south around
+5 knots in the afternoon. Seas 1 foot or less. Wave Detail: South
+1 foot at 5 seconds. Bay and inland waters smooth. 
+.SATURDAY NIGHT...Northeast winds around 5 knots, becoming east
+after midnight. Seas 1 foot or less. Bay and inland waters light
+chop. 
+.SUNDAY...Southeast winds 5 to 10 knots. Seas 1 foot or less,
+then around 2 feet in the afternoon. Bay and inland waters light
+chop. 
+.SUNDAY NIGHT...South winds 5 to 10 knots. Seas 1 foot or less,
+then around 2 feet after midnight. Bay and inland waters light
+chop. 
+.MONDAY...South winds 10 to 15 knots. Seas around 2 feet. Bay and
+inland waters a moderate chop. 
 
 Winds and seas higher in and near thunderstorms.
 
