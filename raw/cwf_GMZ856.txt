@@ -1,34 +1,31 @@
-GMZ856-050815-
+GMZ856-052115-
 Coastal waters from Bonita Beach to Englewood FL out 20 NM-
-210 PM EST Fri Dec 4 2026
+317 AM EST Sat Dec 5 2026
 
+.TODAY...East winds 5 to 10 knots, diminishing to around 5 knots
+late. Seas 1 foot or less. Wave Detail: Southeast 1 foot at
+4 seconds. Bay and inland waters light chop. 
 .TONIGHT...East winds around 5 knots, increasing to 5 to 10 knots
-after midnight. Seas 1 foot or less. Wave Detail: South 1 foot at
-5 seconds. Bay and inland waters light chop. A slight chance of
-showers early this evening. 
-.SATURDAY...East winds 5 to 10 knots, diminishing to around
-5 knots in the afternoon. Seas 1 foot or less. Wave Detail:
-Southeast 1 foot at 4 seconds. Bay and inland waters light chop. 
-.SATURDAY NIGHT...East winds around 5 knots, increasing to 5 to
-10 knots after midnight. Seas 1 foot or less. Wave Detail: South
-1 foot at 5 seconds. Bay and inland waters light chop. 
-.SUNDAY...Southeast winds 5 to 10 knots. Seas 1 foot or less.
-Wave Detail: Southeast 1 foot at 4 seconds. Bay and inland waters
-light chop. 
+after midnight. Seas 1 foot or less. Wave Detail: Southeast
+1 foot at 4 seconds. Bay and inland waters light chop. 
+.SUNDAY...Southeast winds around 10 knots, becoming south in the
+afternoon. Seas 1 foot or less. Wave Detail: Southeast 1 foot at
+4 seconds. Bay and inland waters light chop. 
 .SUNDAY NIGHT...South winds 5 to 10 knots. Seas 1 foot or less.
 Wave Detail: South 1 foot at 4 seconds. Bay and inland waters
 light chop. 
-.MONDAY...South winds 5 to 10 knots. Seas 1 foot or less. Wave
-Detail: South 1 foot at 5 seconds. Bay and inland waters light
-chop. 
+.MONDAY...South winds around 5 knots. Seas 1 foot or less. Wave
+Detail: South 1 foot at 4 seconds. Bay and inland waters smooth. 
 .MONDAY NIGHT...South winds around 5 knots. Seas 1 foot or less.
-Bay and inland waters smooth. 
-.TUESDAY...Southeast winds around 5 knots. Seas 1 foot or less.
-Bay and inland waters smooth. 
+Wave Detail: South 1 foot at 4 seconds. Bay and inland waters
+smooth. 
+.TUESDAY...Southeast winds around 5 knots, becoming south around
+5 knots in the afternoon. Seas 1 foot or less. Bay and inland
+waters smooth. 
 .TUESDAY NIGHT...North winds around 5 knots, becoming east around
 5 knots after midnight. Seas 1 foot or less. Bay and inland
 waters smooth. 
-.WEDNESDAY...Southeast winds around 5 knots. Seas 1 foot or less.
-Bay and inland waters smooth.
+.WEDNESDAY...East winds 5 to 10 knots, becoming south in the
+afternoon. Seas 1 foot or less. Bay and inland waters light chop.
 
 $$
