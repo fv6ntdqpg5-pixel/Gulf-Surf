@@ -1,11 +1,9 @@
-GMZ656-657-676-042000-
+GMZ656-657-676-050800-
 Coastal waters from Chokoloskee to Bonita Beach FL out 20 NM-
 Coastal waters from East Cape Sable to Chokoloskee FL out 20 NM-
 Waters from Chokoloskee to Bonita Beach FL from 20 to 60 NM-
-246 AM EST Fri Dec 4 2026
+251 PM EST Fri Dec 4 2026
 
-.TODAY...SE winds 10 to 15 kt. Seas around 2 ft. Wave Detail: E 2 ft
-at 3 seconds. Bay and inland waters light chop. 
 .TONIGHT...E winds 5 to 10 kt. Seas around 2 ft. Wave Detail: SE
 2 ft at 4 seconds. Bay and inland waters light chop. 
 .SAT...E winds 5 to 10 kt. Seas around 2 ft in the morning, then
@@ -17,16 +15,19 @@ and inland waters light chop.
 .SUN...E winds 10 to 15 kt, becoming SE 5 to 10 kt in the afternoon.
 Seas around 2 ft. Wave Detail: E 2 ft at 3 seconds. Bay and inland
 waters light chop. 
-.SUN NIGHT...SE winds 5 to 10 kt. Seas around 2 ft. Wave Detail: SE
-2 ft at 3 seconds. Bay and inland waters light chop. 
-.MON...SE winds 5 to 10 kt. Seas less than 2 ft or less. Bay and
-inland waters light chop. 
+.SUN NIGHT...SE winds 5 to 10 kt. Seas less than 2 ft or less. Wave
+Detail: SE 1 foot at 3 seconds. Bay and inland waters light chop. 
+.MON...SE winds around 5 kt. Seas less than 2 ft or less. Wave
+Detail: SE 1 foot at 3 seconds. Bay and inland waters smooth. 
 .MON NIGHT...SE winds around 5 kt. Seas less than 2 ft or less. Bay
 and inland waters smooth. 
 .TUE...SE winds around 5 kt. Seas less than 2 ft or less. Bay and
 inland waters smooth. 
-.TUE NIGHT...E winds around 5 kt, increasing to 5 to 10 kt after
-midnight. Seas less than 2 ft or less. Bay and inland waters light
-chop.
+.TUE NIGHT...E winds around 5 kt. Seas less than 2 ft or less. Bay
+and inland waters smooth. 
+.WED...SE winds around 5 kt. Seas less than 2 ft or less. Bay and
+inland waters smooth. 
+.WED NIGHT...SE winds 5 to 10 kt. Seas less than 2 ft or less. Bay
+and inland waters light chop.
 
 $$
