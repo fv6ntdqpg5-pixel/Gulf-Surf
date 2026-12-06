@@ -1,52 +1,46 @@
-GMZ655-061200-
+GMZ655-070000-
 Coastal waters from Okaloosa-
 Walton County Line to Pensacola FL out 20 NM-
-523 PM CST Sat Dec 5 2026
+502 AM CST Sun Dec 6 2026
 
-...DENSE FOG ADVISORY IN EFFECT UNTIL 10 AM CST SUNDAY...
+...DENSE FOG ADVISORY IN EFFECT UNTIL 10 AM CST THIS MORNING...
 
-.TONIGHT...Southeast winds 5 to 10 knots, increasing to 10 to
-15 knots late. Seas around 2 feet. Wave Detail: Southeast 2 feet
-at 6 seconds. Widespread dense fog. A slight chance of showers
-after midnight. 
-.SUNDAY...South winds 10 to 15 knots with gusts up to 20 knots.
+.TODAY...South winds 10 to 15 knots with gusts up to 20 knots.
 Seas 2 to 4 feet, occasionally to 5 feet. Wave Detail: South
-4 feet at 6 seconds. A slight chance of showers in the morning,
-then a chance of showers with a slight chance of thunderstorms in
-the afternoon. Patchy dense fog. 
-.SUNDAY NIGHT...Southwest winds 10 to 15 knots with gusts up to
+4 feet at 6 seconds. A slight chance of showers and thunderstorms
+late this morning and afternoon. 
+.TONIGHT...Southwest winds 10 to 15 knots with gusts up to
 20 knots. Seas 3 to 4 feet, occasionally to 5 feet. Wave Detail:
-South 4 feet at 6 seconds. A slight chance of thunderstorms.
-Showers. Patchy fog. 
-.MONDAY...Northwest winds around 10 knots. Seas 2 to 3 feet. Wave
-Detail: Southwest 3 feet at 6 seconds. Patchy dense fog in the
-morning. Showers likely, mainly in the morning. 
+South 4 feet at 6 seconds. Showers likely with a chance of
+thunderstorms in the evening, then showers with a slight chance
+of thunderstorms after midnight. 
+.MONDAY...Northwest winds 10 to 15 knots. Seas 2 to 3 feet. Wave
+Detail: Southwest 3 feet at 6 seconds. A chance of showers,
+mainly in the morning. 
 .MONDAY NIGHT...North winds 10 to 15 knots. Seas 2 to 3 feet.
 Wave Detail: North 2 feet at 3 seconds and south 2 feet at
 6 seconds. 
 .TUESDAY...North winds 10 to 15 knots, diminishing to 5 to
 10 knots in the afternoon. Seas around 2 feet. Wave Detail: North
 2 feet at 3 seconds and south 1 foot at 6 seconds. 
-.TUESDAY NIGHT...Northeast winds 5 to 10 knots. Seas around
-2 feet. Wave Detail: Northeast 1 foot at 3 seconds and south
-1 foot at 6 seconds. A slight chance of showers. 
-.WEDNESDAY...Northeast winds 10 to 15 knots. Seas around 2 feet.
-Wave Detail: Northeast 2 feet at 3 seconds and south 1 foot at
-5 seconds. A chance of showers. A slight chance of thunderstorms
-in the morning, then a chance of thunderstorms in the afternoon. 
-.WEDNESDAY NIGHT...North winds 10 to 15 knots. Seas 2 to 3 feet.
-Wave Detail: Northeast 2 feet at 4 seconds and south 1 foot at
-7 seconds. Showers likely with a slight chance of thunderstorms
-in the evening, then a chance of showers after midnight. 
-.THURSDAY...North winds around 15 knots. Seas 2 to 3 feet. Wave
+.TUESDAY NIGHT...North winds 5 to 10 knots. Seas 1 foot or less.
+Wave Detail: Northeast 1 foot at 3 seconds and south 1 foot at
+6 seconds. A slight chance of showers after midnight. 
+.WEDNESDAY...Northeast winds around 10 knots. Seas around 2 feet
+in the morning, then 1 foot or less. Wave Detail: Northeast
+2 feet at 3 seconds and south 1 foot at 5 seconds, becoming east
+1 foot at 4 seconds and south 1 foot at 7 seconds. A chance of
+showers. 
+.WEDNESDAY NIGHT...North winds 10 to 15 knots. Seas around
+2 feet. Wave Detail: Northeast 2 feet at 4 seconds and south
+1 foot at 7 seconds. A chance of showers, mainly in the evening. 
+.THURSDAY...North winds 10 to 15 knots. Seas 2 to 3 feet. Wave
 Detail: North 2 feet at 3 seconds and southeast 1 foot at
-6 seconds. A chance of showers. 
-.THURSDAY NIGHT...Northwest winds 15 to 20 knots. Seas 2 to
-3 feet, building to 3 to 5 feet, occasionally to 6 feet after
-midnight. Wave Detail: Northwest 3 feet at 4 seconds and south
-1 foot at 6 seconds, becoming northwest 2 feet at 5 seconds and
-south 1 foot at 6 seconds. A slight chance of showers in the
-evening. 
+6 seconds. A slight chance of showers in the morning, then a
+chance of showers in the afternoon. 
+.THURSDAY NIGHT...North winds 15 to 20 knots. Seas 2 to 3 feet.
+Wave Detail: West 3 feet at 5 seconds and south 1 foot at
+6 seconds. 
 
 Winds and seas higher in and near thunderstorms.
 
