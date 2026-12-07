@@ -1,32 +1,35 @@
-GMZ656-657-676-070800-
+GMZ656-657-676-072000-
 Coastal waters from Chokoloskee to Bonita Beach FL out 20 NM-
 Coastal waters from East Cape Sable to Chokoloskee FL out 20 NM-
 Waters from Chokoloskee to Bonita Beach FL from 20 to 60 NM-
-251 PM EST Sun Dec 6 2026
+251 AM EST Mon Dec 7 2026
 
-.TONIGHT...SE winds 5 to 10 kt. Seas less than 2 ft or less. Wave
-Detail: SE 1 foot at 3 seconds. Bay and inland waters light chop. 
-.MON...SE winds around 5 kt. Seas less than 2 ft or less. Wave
-Detail: SE 1 foot at 3 seconds. Bay and inland waters smooth. 
-.MON NIGHT...S winds around 5 kt, becoming E after midnight. Seas
-less than 2 ft or less. Bay and inland waters smooth.
-.TUE...E winds around 5 kt. Seas less than 2 ft or less. Bay and
-inland waters smooth. 
-.TUE NIGHT...NE winds around 5 kt. Seas less than 2 ft or less. Wave
-Detail: NW 1 foot at 5 seconds. Bay and inland waters smooth. 
-.WED...SE winds 5 to 10 kt. Seas less than 2 ft or less. Wave
-Detail: E 1 foot at 2 seconds and NW 1 foot at 5 seconds. Bay and
+.TODAY...SE winds 5 to 10 kt, becoming S this afternoon. Seas less
+than 2 ft or less. Wave Detail: SE 1 foot at 3 seconds. Bay and
 inland waters light chop. 
-.WED NIGHT...S winds 5 to 10 kt. Seas less than 2 ft or less. Bay
-and inland waters light chop. 
+.TONIGHT...S winds around 5 kt. Seas less than 2 ft or less. Wave
+Detail: S 1 foot at 3 seconds. Bay and inland waters smooth. 
+.TUE...SE winds around 5 kt. Seas less than 2 ft or less. Wave
+Detail: SW 1 foot at 4 seconds. Bay and inland waters smooth. 
+.TUE NIGHT...NE winds around 5 kt. Seas less than 2 ft or less. Bay
+and inland waters smooth. 
+.WED...SE winds around 5 kt. Seas less than 2 ft or less. Wave
+Detail: NW 1 foot at 6 seconds. Bay and inland waters smooth. 
+.WED NIGHT...S winds around 5 kt, increasing to 5 to 10 kt after
+midnight. Seas less than 2 ft or less. Wave Detail: S 1 foot at
+2 seconds and NW 1 foot at 5 seconds. Bay and inland waters light
+chop. 
 .THU...SW winds 10 to 15 kt, becoming W 15 to 20 kt with gusts up to
-25 kt in the afternoon. Seas 2 to 3 ft. Bay and inland waters choppy
-in exposed areas. A chance of showers in the afternoon. 
-.THU NIGHT...N winds 20 to 25 kt with gusts up to 30 kt. Seas 4 to
-6 ft, occasionally to 8 ft. Bay and inland waters a moderate chop. 
-.FRI...N winds 20 to 25 kt, diminishing to 15 to 20 kt in the
-afternoon. Seas 4 to 6 ft, occasionally to 8 ft. Bay and inland
-waters a moderate chop. 
+25 kt in the afternoon. Seas less than 2 ft or less, then 2 to 3 ft
+in the afternoon. Bay and inland waters choppy in exposed areas.
+Scattered showers in the afternoon. 
+.THU NIGHT...NW winds 20 to 25 kt, becoming N 25 to 30 kt after
+midnight. Seas 2 to 4 ft, occasionally to 5 ft, building to 4 to
+6 ft, occasionally to 8 ft after midnight. Bay and inland waters
+rough in exposed areas. 
+.FRI...N winds 25 to 30 kt, diminishing to 20 to 25 kt in the
+afternoon. Seas 5 to 7 ft, occasionally to 9 ft. Bay and inland
+waters rough in exposed areas. 
 .FRI NIGHT...NE winds 15 to 20 kt. Seas 3 to 5 ft, occasionally to
 6 ft. Bay and inland waters a moderate chop.
 
