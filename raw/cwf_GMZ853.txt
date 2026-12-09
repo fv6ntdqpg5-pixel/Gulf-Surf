@@ -1,43 +1,53 @@
-GMZ853-082115-
+GMZ853-091345-
 Coastal waters from Englewood to Tarpon Springs FL out 20 NM-
-315 AM EST Tue Dec 8 2026
+803 PM EST Tue Dec 8 2026
 
-...DENSE FOG ADVISORY IN EFFECT UNTIL 10 AM EST THIS MORNING...
-
-.TODAY...North winds 5 to 10 knots. Seas around 2 feet. Wave
-Detail: West 2 feet at 5 seconds and south 1 foot at 4 seconds.
-Bay and inland waters light chop. 
 .TONIGHT...North winds 5 to 10 knots. Seas around 2 feet. Wave
-Detail: Northwest 2 feet at 5 seconds and south 1 foot at
-4 seconds. Bay and inland waters light chop. 
-.WEDNESDAY...Northeast winds around 5 knots, becoming west in the
-afternoon. Seas around 2 feet in the morning, then 1 foot or
-less. Wave Detail: North 1 foot at 5 seconds, becoming north
-1 foot at 3 seconds and west 1 foot at 5 seconds. Bay and inland
+Detail: West 2 feet at 6 seconds and northwest 1 foot at
+2 seconds. Bay and inland waters light chop. 
+.WEDNESDAY...Northwest winds around 5 knots. Seas around 2 feet
+in the morning, then 1 foot or less. Wave Detail: North 1 foot at
+3 seconds and northwest 1 foot at 3 seconds, becoming northwest
+1 foot at 3 seconds and west 1 foot at 6 seconds. Bay and inland
 waters smooth. 
-.WEDNESDAY NIGHT...Southwest winds around 5 knots, increasing to
+.WEDNESDAY NIGHT...West winds around 5 knots, becoming southwest
 10 to 15 knots after midnight. Seas 1 foot or less, then around
-2 feet after midnight. Wave Detail: West 1 foot at 5 seconds,
-becoming west 1 foot at 4 seconds. Bay and inland waters a
-moderate chop. A chance of showers after midnight. 
+2 feet after midnight. Wave Detail: East 1 foot at 2 seconds and
+northwest 1 foot at 5 seconds, becoming west 2 feet at 4 seconds.
+Bay and inland waters a moderate chop. Scattered showers with
+isolated thunderstorms after midnight. 
 .THURSDAY...West winds 15 to 20 knots, becoming northwest 20 to
-25 knots with gusts up to 30 knots in the afternoon. Seas 2 to
-3 feet, building to 4 to 6 feet, occasionally to 8 feet in the
-afternoon. Wave Detail: West 3 feet at 5 seconds, becoming west
-5 feet at 4 seconds. Bay and inland waters rough. Showers likely,
-mainly in the morning. 
-.THURSDAY NIGHT...Northwest winds 25 to 30 knots. Seas 5 to
-7 feet, occasionally to 9 feet, building to 6 to 9 feet,
-occasionally to 11 feet after midnight. Wave Detail: Northwest
-7 feet at 6 seconds, becoming northwest 9 feet at 7 seconds. Bay
-and inland waters very rough. 
-.FRIDAY...North winds 25 to 30 knots, diminishing to 20 to
-25 knots in the afternoon. Seas 6 to 9 feet, occasionally to
-11 feet, subsiding to 5 to 7 feet, occasionally to 9 feet in the
-afternoon. Bay and inland waters very rough. 
+25 knots in the afternoon. Seas 2 to 3 feet, building to 4 to
+6 feet, occasionally to 8 feet in the afternoon. Wave Detail:
+Southwest 3 feet at 5 seconds, becoming west 5 feet at 5 seconds.
+Bay and inland waters rough. Numerous showers, mainly in the
+morning. 
+.THURSDAY NIGHT...Northwest winds 20 to 25 knots, increasing to
+25 to 30 knots after midnight. Seas 5 to 6 feet, occasionally to
+8 feet, building to 6 to 8 feet, occasionally to 10 feet after
+midnight. Wave Detail: Northwest 6 feet at 7 seconds and
+northwest 1 foot at 3 seconds, becoming northwest 8 feet at
+7 seconds and northwest 1 foot at 3 seconds. Bay and inland
+waters very rough. 
+.FRIDAY...North winds 25 to 30 knots, diminishing to 15 to
+20 knots in the afternoon. Seas 5 to 8 feet, occasionally to
+10 feet, subsiding to 4 to 6 feet, occasionally to 8 feet in the
+afternoon. Wave Detail: Northwest 8 feet at 8 seconds and
+northwest 1 foot at 3 seconds, becoming north 6 feet at 7 seconds
+and north 1 foot at 4 seconds. Bay and inland waters very rough. 
 .FRIDAY NIGHT...Northeast winds 10 to 15 knots. Seas 3 to 5 feet,
-occasionally to 6 feet. Bay and inland waters a moderate chop. 
+occasionally to 6 feet, subsiding to 2 to 3 feet after midnight.
+Bay and inland waters a moderate chop. 
 .SATURDAY...East winds 10 to 15 knots. Seas 2 to 3 feet. Bay and
-inland waters a moderate chop.
+inland waters a moderate chop. 
+.SATURDAY NIGHT...East winds 10 to 15 knots, increasing to 15 to
+20 knots after midnight. Seas 2 to 3 feet. Bay and inland waters
+choppy. Isolated showers in the evening. 
+.SUNDAY...East winds 15 to 20 knots, becoming southeast 20 to
+25 knots in the afternoon. Seas 2 to 4 feet, occasionally to
+5 feet. Bay and inland waters rough. Isolated showers in the
+morning, then scattered showers in the afternoon. 
+
+Winds and seas higher in and near thunderstorms.
 
 $$

@@ -1,43 +1,53 @@
-GMZ650-655-082200-
+GMZ650-655-091000-
 Coastal waters from Pensacola FL to Pascagoula MS out 20 NM-
 Coastal waters from Okaloosa-
 Walton County Line to Pensacola FL out 20 NM-
-301 AM CST Tue Dec 8 2026
+302 PM CST Tue Dec 8 2026
 
-.TODAY...North winds 10 to 15 knots, diminishing to around
-5 knots. Seas 2 to 3 feet. Wave Detail: North 2 feet at 3 seconds
-and south 1 foot at 6 seconds. 
 .TONIGHT...North winds around 5 knots, increasing to 5 to
-10 knots after midnight. Seas 1 foot or less. Wave Detail:
-Northeast 1 foot at 3 seconds and south 1 foot at 6 seconds. 
-.WEDNESDAY...Northeast winds 5 to 10 knots. Seas 1 foot or less.
-Wave Detail: Northeast 1 foot at 2 seconds and south 1 foot at
-6 seconds. A chance of showers in the morning, then showers in
-the afternoon. 
+10 knots late. Seas 1 foot or less. Wave Detail: Northeast 1 foot
+at 3 seconds and south 1 foot at 6 seconds. 
+.WEDNESDAY...North winds 5 to 10 knots. Seas 1 foot or less. Wave
+Detail: Northeast 1 foot at 2 seconds and south 1 foot at
+6 seconds. A chance of showers in the morning, then showers
+likely in the afternoon. 
 .WEDNESDAY NIGHT...North winds 5 to 10 knots, increasing to 10 to
 15 knots with gusts up to 20 knots after midnight. Seas 1 foot or
 less, then around 2 feet after midnight. Wave Detail: Northeast
-1 foot at 3 seconds and south 1 foot at 5 seconds, becoming north
+1 foot at 2 seconds and west 1 foot at 5 seconds, becoming north
 2 feet at 3 seconds. Showers, mainly in the evening. 
 .THURSDAY...Northwest winds around 15 knots with gusts up to
-20 knots, increasing to 25 to 30 knots in the afternoon. Seas
-2 to 4 feet, occasionally to 5 feet. Wave Detail: West 4 feet at
+20 knots, increasing to 20 to 25 knots with gusts up to 30 knots
+in the afternoon. Seas 2 to 4 feet, occasionally to 5 feet. Wave
+Detail: West 4 feet at 5 seconds. 
+.THURSDAY NIGHT...Northwest winds 20 to 25 knots, diminishing to
+15 to 20 knots after midnight. Seas 3 to 5 feet, occasionally to
+6 feet. Wave Detail: West 5 feet at 5 seconds. 
+.FRIDAY...North winds 10 to 15 knots with gusts up to 20 knots,
+diminishing to 5 to 10 knots in the afternoon. Seas 2 to 4 feet,
+occasionally to 5 feet. Wave Detail: Northwest 3 feet at
 5 seconds. 
-.THURSDAY NIGHT...Northwest winds 25 to 30 knots, diminishing to
-20 to 25 knots after midnight. Seas 4 to 6 feet, occasionally to
-8 feet. Wave Detail: West 5 feet at 6 seconds. 
-.FRIDAY...North winds 15 to 20 knots, diminishing to 5 to
-10 knots in the afternoon. Seas 2 to 4 feet, occasionally to
-5 feet. Wave Detail: Northwest 3 feet at 5 seconds. 
 .FRIDAY NIGHT...Northeast winds around 5 knots, becoming east
 after midnight. Seas 1 foot or less. Wave Detail: East 1 foot at
 2 seconds and west 1 foot at 5 seconds. 
-.SATURDAY...Southeast winds 10 to 15 knots. Seas 2 to 3 feet.
-Wave Detail: Southeast 3 feet at 4 seconds. 
+.SATURDAY...Southeast winds 10 to 15 knots, increasing to 15 to
+20 knots in the afternoon. Seas 2 to 4 feet, occasionally to
+5 feet. Wave Detail: Southeast 4 feet at 5 seconds. 
 .SATURDAY NIGHT...Southeast winds 15 to 20 knots. Seas 4 to
-6 feet, occasionally to 8 feet. Wave Detail: Southeast 5 feet at
-6 seconds. A chance of showers. A slight chance of thunderstorms
-after midnight. 
+6 feet, occasionally to 8 feet. Wave Detail: Southeast 6 feet at
+6 seconds. A slight chance of showers in the evening, then a
+chance of showers after midnight. 
+.SUNDAY...Southeast winds 20 to 25 knots, increasing to 25 to
+30 knots in the afternoon. Seas 5 to 8 feet, occasionally to
+10 feet, building to 8 to 11 feet, occasionally to 14 feet in the
+afternoon. Wave Detail: Southeast 8 feet at 7 seconds, becoming
+southeast 11 feet at 8 seconds. Showers with a slight chance of
+thunderstorms in the morning, then showers with a chance of
+thunderstorms in the afternoon. 
+.SUNDAY NIGHT...Southeast winds 25 to 30 knots, becoming south
+15 to 20 knots after midnight. Seas 9 to 13 feet, occasionally to
+17 feet. Wave Detail: Southeast 12 feet at 9 seconds. Showers. A
+chance of thunderstorms, mainly in the evening. 
 
 Winds and seas higher in and near thunderstorms.
 
