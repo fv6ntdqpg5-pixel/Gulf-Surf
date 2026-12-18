@@ -1,48 +1,53 @@
-GMZ650-655-182100-
+GMZ650-655-191000-
 Coastal waters from Pensacola FL to Pascagoula MS out 20 NM-
 Coastal waters from Okaloosa-
 Walton County Line to Pensacola FL out 20 NM-
-252 AM CST Fri Dec 18 2026
+302 PM CST Fri Dec 18 2026
 
-...SMALL CRAFT ADVISORY IN EFFECT FROM LATE TONIGHT THROUGH
-SATURDAY MORNING...
+...SMALL CRAFT ADVISORY IN EFFECT FROM MIDNIGHT CST TONIGHT
+THROUGH SATURDAY MORNING...
 
-.TODAY...Northeast winds 5 to 10 knots, becoming north late. Seas
-around 2 feet. Wave Detail: Northeast 2 feet at 4 seconds and
-southwest 1 foot at 3 seconds. 
-.TONIGHT...Northwest winds 10 to 15 knots, becoming north 15 to
-20 knots with gusts up to 25 knots after midnight. Seas 1 foot or
-less, then 2 to 3 feet after midnight. Wave Detail: North 1 foot
-at 2 seconds and southeast 1 foot at 5 seconds, becoming
-northeast 2 feet at 4 seconds. 
-.SATURDAY...North winds 15 to 20 knots, diminishing to 10 to
-15 knots in the afternoon. Seas 2 to 3 feet. Wave Detail: North
+.TONIGHT...Northwest winds 5 to 10 knots, increasing to 10 to
+15 knots late this evening, then becoming north 15 to 20 knots
+with gusts up to 25 knots after midnight. Seas 2 to 3 feet. Wave
+Detail: North 3 feet at 3 seconds and southeast 1 foot at
+5 seconds. 
+.SATURDAY...North winds 15 to 20 knots with gusts up to 25 knots.
+Seas 2 to 4 feet, occasionally to 5 feet. Wave Detail: North
 3 feet at 3 seconds. 
-.SATURDAY NIGHT...Northeast winds 5 to 10 knots. Seas around
-2 feet in the evening, then 1 foot or less. Wave Detail:
-Northeast 2 feet at 3 seconds, becoming northeast 1 foot at
-3 seconds. 
+.SATURDAY NIGHT...Northeast winds 10 to 15 knots. Seas 2 to
+3 feet. Wave Detail: Northeast 2 feet at 3 seconds. 
 .SUNDAY...East winds 5 to 10 knots. Seas 1 foot or less. Wave
 Detail: East 1 foot at 3 seconds. 
-.SUNDAY NIGHT...East winds around 5 knots, increasing to 5 to
-10 knots after midnight. Seas 1 foot or less. Wave Detail: East
-1 foot at 3 seconds. 
+.SUNDAY NIGHT...East winds 5 to 10 knots. Seas 1 foot or less.
+Wave Detail: East 1 foot at 4 seconds. 
 .MONDAY...East winds 10 to 15 knots. Seas around 2 feet. Wave
-Detail: East 2 feet at 4 seconds. 
-.MONDAY NIGHT...East winds 15 to 20 knots. Seas 2 to 3 feet,
-building to 3 to 5 feet, occasionally to 6 feet after midnight.
-Wave Detail: Southeast 3 feet at 5 seconds, becoming southeast
-5 feet at 6 seconds. A chance of showers. A slight chance of
-thunderstorms after midnight. 
+Detail: East 2 feet at 3 seconds. 
+.MONDAY NIGHT...East winds 10 to 15 knots, becoming southeast
+15 to 20 knots after midnight. Seas 2 to 4 feet, occasionally to
+5 feet. Wave Detail: Southeast 4 feet at 5 seconds. A chance of
+showers. 
 .TUESDAY...Southeast winds 15 to 20 knots, increasing to 20 to
-25 knots in the afternoon. Seas 5 to 7 feet, occasionally to
-9 feet, building to 6 to 9 feet, occasionally to 11 feet in the
-afternoon. Wave Detail: Southeast 7 feet at 7 seconds, becoming
-southeast 9 feet at 8 seconds. A chance of thunderstorms.
-Showers.
-.TUESDAY NIGHT...Southeast winds 20 to 25 knots. Seas 6 to
-9 feet, occasionally to 11 feet. Wave Detail: Southeast 9 feet at
-8 seconds. A slight chance of thunderstorms. Showers.
+25 knots in the afternoon. Seas 4 to 6 feet, occasionally to
+8 feet, building to 6 to 9 feet, occasionally to 11 feet in the
+afternoon. Wave Detail: Southeast 6 feet at 6 seconds, becoming
+southeast 8 feet at 7 seconds. Showers likely with a slight
+chance of thunderstorms in the morning, then showers with a
+chance of thunderstorms in the afternoon. 
+.TUESDAY NIGHT...South winds 20 to 25 knots. Seas 6 to 9 feet,
+occasionally to 11 feet. Wave Detail: Southeast 9 feet at
+8 seconds. A chance of thunderstorms. Showers.
+.WEDNESDAY...South winds 20 to 25 knots, becoming southwest 25 to
+30 knots in the afternoon. Seas 8 to 11 feet, occasionally to
+14 feet. Wave Detail: South 10 feet at 8 seconds. Showers with a
+chance of thunderstorms in the morning, then showers with a
+slight chance of thunderstorms in the afternoon. 
+.WEDNESDAY NIGHT...Southwest winds 20 to 25 knots, becoming
+northwest after midnight. Seas 7 to 10 feet, occasionally to
+13 feet, subsiding to 3 to 5 feet, occasionally to 6 feet after
+midnight. Wave Detail: South 10 feet at 8 seconds, becoming
+southwest 5 feet at 8 seconds. A slight chance of thunderstorms.
+Showers likely, mainly in the evening. 
 
 Winds and seas higher in and near thunderstorms.
 
