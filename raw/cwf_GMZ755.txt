@@ -1,4 +1,4 @@
-GMZ751-752-755-770-772-775-190730-
+GMZ751-752-755-770-772-775-191415-
 Coastal waters from Mexico Beach to Okaloosa Walton County Line
 FL out 20 NM-
 Coastal waters from Mexico Beach to Apalachicola FL out 20 NM-
@@ -8,21 +8,20 @@ Waters from Mexico Beach to Okaloosa Walton County Line FL from
 20 to 60 NM-
 Waters from Apalachicola to Mexico Beach FL from 20 to 60 NM-
 Waters from  Suwannee River to Apalachicola FL from 20 to 60 NM-
-152 PM EST Fri Dec 18 2026 /1252 PM CST Fri Dec 18 2026/
+849 PM EST Fri Dec 18 2026 /749 PM CST Fri Dec 18 2026/
 
 ...SMALL CRAFT ADVISORY IN EFFECT FROM 1 AM EST /MIDNIGHT CST/
 SATURDAY THROUGH SATURDAY AFTERNOON...
 
-.TONIGHT...Northeast winds 5 to 10 knots, becoming northwest 
-around 20 knots with gusts up to 30 knots after midnight. Waves 1 
-foot or less, then 2 to 3 feet after midnight. Wave Detail: East 1
-foot at 3 seconds and northwest 1 foot at 4 seconds, becoming 
-northwest 3 feet at 4 seconds and east 1 foot at 3 seconds. 
-Protected waters choppy. 
-.SATURDAY...North winds around 20 knots with gusts up to 30 
-knots, decreasing to 15 to 20 knots during the afternoon. Seas 3 
-to 5 feet, occasionally to 6 feet. Wave Detail: Northwest 5 feet 
-at 5 seconds. Protected waters choppy. 
+.REST OF TONIGHT...North winds 5 to 10 knots, becoming northwest
+10 to 15 knots with gusts up to 20 knots, then increasing to
+20 to 25 knots with gusts up to 30 knots late. Waves 1 foot or 
+less, then 2 to 3 feet. Wave Detail: Northwest 1 foot at 3 seconds
+and east 1 foot at 3 seconds, becoming northwest 3 feet at 4 
+seconds and east 1 foot at 3 seconds. Protected waters choppy. 
+.SATURDAY...North winds 15 to 20 knots with gusts up to 30 knots.
+Seas 3 to 5 feet, occasionally to 6 feet. Wave Detail: Northwest
+5 feet at 5 seconds. Protected waters choppy. 
 .SATURDAY NIGHT...North winds 15 to 20 knots, becoming northeast
 10 to 15 knots after midnight. Seas 2 to 4 feet. Wave Detail:
 North 4 feet at 5 seconds. Protected waters choppy. 
@@ -33,12 +32,14 @@ Detail: Northeast 2 feet at 4 seconds and northwest 2 feet at
 the evening, then 1 foot or less. Wave Detail: East 1 foot at
 3 seconds. Protected waters a light chop. 
 .MONDAY...East winds 5 to 10 knots, increasing to 10 to 15 knots
-in the afternoon. Waves 1 foot or less, then around 2 feet in the
-afternoon. Protected waters a moderate chop. A slight chance of
-showers in the afternoon. 
-.MONDAY NIGHT...East winds 15 to 20 knots. Seas 2 to 4 feet.
-Protected waters choppy. A slight chance of showers in the
-evening, then a chance of showers after midnight. 
+with gusts up to 20 knots in the afternoon. Waves 1 foot or less,
+then around 2 feet in the afternoon. Wave Detail: East 1 foot at
+3 seconds, becoming east 2 feet at 3 seconds. Protected waters a
+moderate chop. A slight chance of showers in the afternoon. 
+.MONDAY NIGHT...East winds 15 to 20 knots with gusts up to
+25 knots. Seas 2 to 4 feet. Protected waters choppy. A slight
+chance of showers in the evening, then a chance of showers after
+midnight. 
 .TUESDAY...Southeast winds 20 to 25 knots. Seas 5 to 7 feet,
 occasionally to 9 feet. Protected waters rough. A chance of
 showers in the morning, then showers likely with a slight chance
@@ -47,6 +48,14 @@ of thunderstorms in the afternoon.
 25 to 30 knots after midnight. Seas 6 to 9 feet, occasionally to
 11 feet. Protected waters very rough. Showers with a slight
 chance of thunderstorms. 
+.WEDNESDAY...South winds 25 to 30 knots. Seas 8 to 11 feet,
+occasionally to 14 feet. Protected waters very rough. Showers. A
+chance of thunderstorms, mainly in the morning. 
+.WEDNESDAY NIGHT...South winds 25 to 30 knots, becoming southwest
+20 to 25 knots after midnight. Seas 8 to 11 feet, occasionally to
+14 feet, subsiding to 6 to 8 feet, occasionally to 10 feet after
+midnight. Protected waters very rough. Showers. A chance of
+thunderstorms, mainly in the evening. 
 
 Winds and waves higher in and near thunderstorms.
 
