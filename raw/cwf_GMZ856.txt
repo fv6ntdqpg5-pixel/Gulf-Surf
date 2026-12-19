@@ -1,17 +1,16 @@
-GMZ856-200315-
+GMZ856-200815-
 Coastal waters from Bonita Beach to Englewood FL out 20 NM-
-943 AM EST Sat Dec 19 2026
+219 PM EST Sat Dec 19 2026
 
 ...SMALL CRAFT ADVISORY IN EFFECT UNTIL 9 PM EST THIS EVENING...
 
-.REST OF TODAY...Northwest winds around 15 knots, becoming north
-20 to 25 knots this afternoon. Seas 2 to 3 feet, building to 3 to
-5 feet, occasionally to 6 feet this afternoon. Wave Detail:
-Northwest 2 feet at 4 seconds, becoming northwest 5 feet at
-6 seconds. Bay and inland waters rough. 
-.TONIGHT...North winds 15 to 20 knots. Seas 3 to 5 feet,
+.THIS AFTERNOON...North winds 20 to 25 knots. Seas 3 to 5 feet,
 occasionally to 6 feet. Wave Detail: North 5 feet at 5 seconds.
-Bay and inland waters choppy. 
+Bay and inland waters rough. 
+.TONIGHT...North winds 15 to 20 knots, becoming northeast 10 to
+15 knots after midnight. Seas 3 to 5 feet, occasionally to
+6 feet. Wave Detail: North 4 feet at 6 seconds. Bay and inland
+waters choppy. 
 .SUNDAY...Northeast winds 10 to 15 knots. Seas 2 to 3 feet. Wave
 Detail: Northwest 3 feet at 6 seconds and northeast 1 foot at
 3 seconds. Bay and inland waters a moderate chop. 
@@ -22,15 +21,18 @@ Detail: Northwest 3 feet at 6 seconds and northeast 1 foot at
 Detail: East 1 foot at 3 seconds and northwest 1 foot at
 5 seconds. Bay and inland waters light chop. 
 .MONDAY NIGHT...East winds 10 to 15 knots. Seas around 2 feet.
-Wave Detail: East 2 feet at 3 seconds. Bay and inland waters a
-moderate chop. A slight chance of showers. 
+Wave Detail: Northeast 2 feet at 4 seconds. Bay and inland waters
+a moderate chop. Isolated showers. 
 .TUESDAY...East winds 10 to 15 knots. Seas around 2 feet. Bay and
-inland waters a moderate chop. A slight chance of showers in the
-morning, then a chance of showers in the afternoon. 
-.TUESDAY NIGHT...Southeast winds 10 to 15 knots, increasing to
-15 to 20 knots after midnight. Seas 2 to 3 feet. Bay and inland
-waters choppy. A slight chance of showers. 
-.WEDNESDAY...Southeast winds 15 to 20 knots. Seas 2 to 4 feet,
-occasionally to 5 feet. Bay and inland waters choppy.
+inland waters a moderate chop. Isolated showers. Isolated
+thunderstorms in the afternoon. 
+.TUESDAY NIGHT...Southeast winds 10 to 15 knots. Seas around
+2 feet. Bay and inland waters a moderate chop. Scattered showers
+with isolated thunderstorms in the evening, then isolated showers
+after midnight. 
+.WEDNESDAY...Southeast winds 15 to 20 knots. Seas 2 to 3 feet.
+Bay and inland waters choppy. 
+
+Winds and seas higher in and near thunderstorms.
 
 $$
