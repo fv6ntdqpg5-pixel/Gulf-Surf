@@ -1,45 +1,44 @@
-GMZ853-221315-
+GMZ853-230315-
 Coastal waters from Englewood to Tarpon Springs FL out 20 NM-
-800 PM EST Mon Dec 21 2026
+942 AM EST Tue Dec 22 2026
 
-.TONIGHT...East winds 10 to 15 knots. Seas 1 foot or less, then
-around 2 feet after midnight. Wave Detail: Northeast 1 foot at
-3 seconds, becoming east 1 foot at 3 seconds. Bay and inland
-waters a moderate chop. A chance of showers early this evening. 
-.TUESDAY...East winds 10 to 15 knots with gusts up to 20 knots.
-Seas around 2 feet. Wave Detail: East 2 feet at 3 seconds. Bay
-and inland waters a moderate chop. A slight chance of showers in
-the afternoon. 
-.TUESDAY NIGHT...Southeast winds 10 to 15 knots, increasing to
-15 to 20 knots after midnight. Seas 2 to 3 feet. Wave Detail:
-Southeast 3 feet at 4 seconds. Bay and inland waters choppy.
-Isolated showers. 
+.TODAY...East winds 10 to 15 knots. Seas around 2 feet. Wave
+Detail: Southeast 2 feet at 4 seconds. Bay and inland waters a
+moderate chop. Scattered showers early this morning, then
+isolated showers late this morning. Scattered showers late. 
+.TONIGHT...Southeast winds 10 to 15 knots, increasing to 15 to
+20 knots after midnight. Seas 2 to 3 feet. Wave Detail: Southeast
+3 feet at 5 seconds. Bay and inland waters choppy. Isolated
+thunderstorms. Numerous showers, mainly in the evening. 
 .WEDNESDAY...Southeast winds 15 to 20 knots, becoming south 20 to
 25 knots in the afternoon. Seas 3 to 5 feet, occasionally to
-6 feet. Wave Detail: South 4 feet at 6 seconds. Bay and inland
-waters rough. Isolated showers. 
+6 feet. Wave Detail: South 4 feet at 5 seconds. Bay and inland
+waters rough. Isolated showers and thunderstorms in the
+afternoon. 
 .WEDNESDAY NIGHT...South winds 15 to 20 knots with gusts up to
-25 knots. Seas 3 to 5 feet, occasionally to 6 feet. Wave Detail:
-South 4 feet at 6 seconds. Bay and inland waters choppy.
-Scattered showers in the evening, then showers with isolated
-thunderstorms after midnight. 
-.THURSDAY...South winds 15 to 20 knots, becoming west 25 to
-30 knots in the afternoon. Seas 3 to 4 feet, occasionally to
-5 feet, building to 4 to 6 feet, occasionally to 8 feet in the
-afternoon. Wave Detail: South 4 feet at 6 seconds, becoming
-southwest 6 feet at 5 seconds. Bay and inland waters very rough.
-Showers. Isolated thunderstorms in the morning, then scattered
-thunderstorms in the afternoon. 
+25 knots. Seas 3 to 4 feet, occasionally to 5 feet. Wave Detail:
+Southwest 4 feet at 6 seconds and south 1 foot at 3 seconds. Bay
+and inland waters choppy. Scattered showers in the evening, then
+widespread showers with isolated thunderstorms after midnight. 
+.THURSDAY...South winds 15 to 20 knots with gusts up to 25 knots,
+becoming west 25 to 30 knots in the afternoon. Seas 3 to 4 feet,
+occasionally to 5 feet, building to 5 to 7 feet, occasionally to
+9 feet in the afternoon. Wave Detail: South 4 feet at 5 seconds,
+becoming west 6 feet at 7 seconds. Bay and inland waters very
+rough. Widespread showers with isolated thunderstorms. 
 .THURSDAY NIGHT...Northwest winds 25 to 30 knots. Seas 6 to
-8 feet, occasionally to 10 feet. Bay and inland waters very
-rough. Numerous showers, mainly in the evening. 
+8 feet, occasionally to 10 feet. Wave Detail: Northwest 8 feet at
+6 seconds. Bay and inland waters very rough. Numerous showers in
+the evening. 
 .FRIDAY...North winds 25 to 30 knots, diminishing to 20 to
 25 knots in the afternoon. Seas 5 to 8 feet, occasionally to
 10 feet. Bay and inland waters very rough. 
 .FRIDAY NIGHT...Northeast winds 15 to 20 knots. Seas 4 to 6 feet,
-occasionally to 8 feet. Bay and inland waters choppy. 
-.SATURDAY...Northeast winds 15 to 20 knots. Seas 2 to 4 feet,
-occasionally to 5 feet. Bay and inland waters choppy. 
+occasionally to 8 feet, subsiding to 2 to 4 feet, occasionally to
+5 feet after midnight. Bay and inland waters choppy. 
+.SATURDAY...Northeast winds 15 to 20 knots, diminishing to 10 to
+15 knots in the afternoon. Seas 2 to 4 feet, occasionally to
+5 feet. Bay and inland waters choppy. 
 
 Winds and seas higher in and near thunderstorms.
 
