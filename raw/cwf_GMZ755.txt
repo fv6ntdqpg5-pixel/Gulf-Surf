@@ -1,23 +1,18 @@
-GMZ755-775-241930-
+GMZ755-775-250830-
 Coastal Waters From  Ochlockonee River to Apalachicola Fl out to
 20 Nm-
 Waters from  Suwannee River to Apalachicola FL from 20 to 60 NM-
-908 AM EST Thu Dec 24 2026
+247 PM EST Thu Dec 24 2026
 
 ...SMALL CRAFT ADVISORY IN EFFECT THROUGH FRIDAY MORNING...
 
-.REST OF TODAY...Northwest winds 15 to 20 knots with gusts up to
-25 knots, increasing to 20 to 25 knots with gusts up to 35 knots
-this afternoon. Seas 5 to 7 feet, occasionally to 9 feet. Wave
-Detail: Southwest 6 feet at 8 seconds. Protected waters rough.
-Rain.
-.TONIGHT...Northwest winds 15 to 20 knots, increasing to 20 to
-25 knots after midnight. Seas 5 to 7 feet, occasionally to
-9 feet. Wave Detail: Northwest 6 feet at 6 seconds. Protected
-waters rough. A chance of rain in the evening. 
-.FRIDAY...North winds 15 to 20 knots with gusts up to 25 knots.
-Seas 4 to 6 feet, occasionally to 8 feet. Wave Detail: Northwest
-5 feet at 6 seconds. Protected waters choppy. 
+.TONIGHT...Northwest winds 20 to 25 knots. Seas 5 to 7 feet, 
+occasionally to 9 feet. Wave Detail: Northwest 6 feet at 6 
+seconds. Protected waters rough. A chance of showers early this 
+evening. 
+.FRIDAY...North winds 20 knots diminishing to 15 to 20 knots in
+the afternoon. Seas 4 to 6 feet, occasionally to 8 feet. Wave 
+Detail: Northwest 5 feet at 6 seconds. Protected waters choppy. 
 .FRIDAY NIGHT...Northeast winds 10 to 15 knots. Seas 2 to 4 feet.
 Wave Detail: West 3 feet at 7 seconds and northeast 2 feet at
 4 seconds. Protected waters a moderate chop. 
@@ -27,16 +22,23 @@ Protected waters a moderate chop.
 .SATURDAY NIGHT...Northeast winds 5 to 10 knots. Seas around
 2 feet. Wave Detail: East 2 feet at 4 seconds and west 1 foot at
 6 seconds. Protected waters a light chop. 
-.SUNDAY...East winds 5 to 10 knots, becoming west 10 to 15 knots
-in the afternoon. Seas around 2 feet. Protected waters a moderate
-chop. A slight chance of showers in the morning. 
-.SUNDAY NIGHT...North winds 15 to 20 knots. Seas 3 to 5 feet,
-occasionally to 6 feet. Protected waters choppy. 
-.MONDAY...Northeast winds 15 to 20 knots, becoming north 5 to
-10 knots in the afternoon. Seas 3 to 5 feet, occasionally to
-6 feet, subsiding to 2 to 3 feet in the afternoon. Protected
-waters choppy. 
-.MONDAY NIGHT...North winds 5 to 10 knots. Seas around 2 feet.
-Protected waters a light chop.
+.SUNDAY...East winds 5 to 10 knots, becoming northwest 10 to
+15 knots with gusts up to 20 knots in the afternoon. Seas around
+2 feet. Wave Detail: West 2 feet at 3 seconds and east 2 feet at
+4 seconds. Protected waters a moderate chop. A slight chance of
+showers in the morning. 
+.SUNDAY NIGHT...North winds 15 to 20 knots with gusts up to
+25 knots. Seas 2 to 4 feet. Protected waters choppy. 
+.MONDAY...Northeast winds 10 to 15 knots, diminishing to 5 to
+10 knots in the afternoon. Seas 2 to 4 feet. Protected waters a
+moderate chop. 
+.MONDAY NIGHT...North winds 5 to 10 knots, becoming northwest
+10 to 15 knots after midnight. Seas around 2 feet. Protected
+waters a moderate chop. 
+.TUESDAY...North winds 10 to 15 knots. Seas 2 to 3 feet.
+Protected waters a moderate chop. A slight chance of showers in
+the morning. 
+.TUESDAY NIGHT...North winds 10 to 15 knots. Seas 2 to 4 feet.
+Protected waters a moderate chop.
 
 $$
