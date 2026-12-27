@@ -1,37 +1,40 @@
-GMZ650-655-280600-
+GMZ650-655-281000-
 Coastal waters from Pensacola FL to Pascagoula MS out 20 NM-
 Coastal waters from Okaloosa-
 Walton County Line to Pensacola FL out 20 NM-
-1108 AM CST Sun Dec 27 2026
+304 PM CST Sun Dec 27 2026
 
-...SMALL CRAFT ADVISORY IN EFFECT THROUGH LATE TONIGHT...
+...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM CST MONDAY...
 
-.THIS AFTERNOON...Northwest winds 15 to 20 knots with gusts up to
-25 knots. Seas 3 to 4 feet, occasionally to 5 feet. Wave Detail:
-South 3 feet at 5 seconds. A chance of showers early. 
-.TONIGHT...North winds 20 to 25 knots, diminishing to 15 to
-20 knots after midnight. Seas 2 to 4 feet, occasionally to
-5 feet. Wave Detail: Northwest 3 feet at 4 seconds and southeast
-1 foot at 5 seconds. 
+.TONIGHT...North winds 15 to 20 knots with gusts up to 25 knots.
+Seas 2 to 4 feet, occasionally to 5 feet. Wave Detail: North
+3 feet at 4 seconds and southwest 2 feet at 5 seconds. 
 .MONDAY...North winds 10 to 15 knots with gusts up to 20 knots,
 diminishing to 5 to 10 knots in the afternoon. Seas 2 to 3 feet.
-Wave Detail: North 2 feet at 3 seconds and west 1 foot at
+Wave Detail: Northeast 3 feet at 4 seconds and west 1 foot at
 5 seconds. 
 .MONDAY NIGHT...Northwest winds 5 to 10 knots. Seas 1 foot or
-less. Wave Detail: North 1 foot at 3 seconds. 
+less. Wave Detail: Northwest 1 foot at 2 seconds and northeast
+1 foot at 3 seconds. 
 .TUESDAY...Northwest winds 5 to 10 knots. Seas 1 foot or less.
-Wave Detail: Northwest 1 foot at 3 seconds. 
+Wave Detail: Northwest 1 foot at 2 seconds. 
 .TUESDAY NIGHT...North winds 5 to 10 knots, becoming northeast
 10 to 15 knots after midnight. Seas 1 foot or less. Wave Detail:
 Northwest 1 foot at 2 seconds. 
 .WEDNESDAY...Northeast winds 10 to 15 knots, becoming east 5 to
-10 knots in the afternoon. Seas 1 foot or less. Wave Detail:
-Northeast 1 foot at 3 seconds. 
-.WEDNESDAY NIGHT...East winds 5 to 10 knots. Seas 1 foot or less.
-Wave Detail: East 1 foot at 4 seconds. 
+10 knots in the afternoon. Seas around 2 feet in the morning,
+then 1 foot or less. Wave Detail: Northeast 1 foot at 3 seconds,
+becoming east 1 foot at 4 seconds. 
+.WEDNESDAY NIGHT...East winds around 5 knots, increasing to 5 to
+10 knots after midnight. Seas 1 foot or less. Wave Detail: East
+1 foot at 4 seconds. 
 .THURSDAY...East winds 5 to 10 knots. Seas 1 foot or less. Wave
 Detail: East 1 foot at 3 seconds. 
 .THURSDAY NIGHT...East winds 5 to 10 knots. Seas 1 foot or less.
-Wave Detail: East 1 foot at 3 seconds.
+Wave Detail: East 1 foot at 3 seconds. 
+.FRIDAY...East winds 5 to 10 knots. Seas 1 foot or less. Wave
+Detail: East 1 foot at 3 seconds. 
+.FRIDAY NIGHT...East winds 5 to 10 knots. Seas 1 foot or less.
+Wave Detail: Southeast 1 foot at 3 seconds.
 
 $$
