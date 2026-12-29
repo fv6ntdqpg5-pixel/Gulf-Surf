@@ -1,4 +1,4 @@
-GMZ730-751-752-755-765-770-772-775-282045-
+GMZ730-751-752-755-765-770-772-775-290730-
 Apalachee Bay or Coastal Waters From Keaton Beach to Ochlockonee
 River FL out to 20 Nm-
 Coastal waters from Mexico Beach to Okaloosa Walton County Line
@@ -11,37 +11,37 @@ Waters from Mexico Beach to Okaloosa Walton County Line FL from
 20 to 60 NM-
 Waters from Apalachicola to Mexico Beach FL from 20 to 60 NM-
 Waters from  Suwannee River to Apalachicola FL from 20 to 60 NM-
-1038 AM EST Mon Dec 28 2026 /938 AM CST Mon Dec 28 2026/
+919 PM EST Mon Dec 28 2026 /819 PM CST Mon Dec 28 2026/
 
-.REST OF TODAY...North winds 10 to 15 knots, becoming northwest
-5 to 10 knots this afternoon. Seas 2 to 4 feet. Wave Detail: West
-3 feet at 7 seconds. Protected waters a moderate chop. 
-.TONIGHT...Northwest winds 5 to 10 knots, increasing to 10 to
-15 knots after midnight. Seas 2 to 3 feet. Wave Detail: West
-2 feet at 7 seconds and northwest 1 foot at 3 seconds. Protected
-waters a moderate chop. 
+.REST OF TONIGHT...Northwest winds 5 to 10 knots. Seas around
+2 feet. Wave Detail: Northwest 2 feet at 5 seconds. Protected
+waters a light chop. 
 .TUESDAY...Northwest winds 10 to 15 knots. Seas around 2 feet.
-Wave Detail: Northwest 2 feet at 4 seconds and west 1 foot at
-7 seconds. Protected waters a moderate chop. 
-.TUESDAY NIGHT...North winds 10 to 15 knots. Seas around 2 feet.
-Wave Detail: North 2 feet at 3 seconds. Protected waters a
+Wave Detail: Northwest 2 feet at 4 seconds. Protected waters a
 moderate chop. 
-.WEDNESDAY...Northeast winds 10 to 15 knots, diminishing to 5 to
-10 knots in the afternoon. Seas around 2 feet. Wave Detail: West
-2 feet at 5 seconds and north 1 foot at 2 seconds. Protected
-waters a moderate chop. 
+.TUESDAY NIGHT...North winds 10 to 15 knots. Seas around 2 feet.
+Wave Detail: North 2 feet at 4 seconds. Protected waters a
+moderate chop. 
+.WEDNESDAY...Northeast winds 10 to 15 knots, becoming north 5 to
+10 knots in the afternoon. Seas around 2 feet. Wave Detail:
+Northwest 2 feet at 4 seconds. Protected waters a moderate chop. 
 .WEDNESDAY NIGHT...Northeast winds 5 to 10 knots. Seas around
-2 feet in the evening, then 1 foot or less. Wave Detail:
-Northeast 1 foot at 2 seconds and northwest 1 foot at 4 seconds,
-becoming north 1 foot at 3 seconds. Protected waters a light
-chop. 
-.THURSDAY...Northeast winds 5 to 10 knots. Waves 1 foot or less.
+2 feet in the evening, then 1 foot or less. Wave Detail: North
+1 foot at 3 seconds, becoming northeast 1 foot at 3 seconds.
 Protected waters a light chop. 
+.THURSDAY...Northeast winds 5 to 10 knots. Waves 1 foot or less.
+Wave Detail: Northeast 1 foot at 3 seconds. Protected waters a
+light chop. 
 .THURSDAY NIGHT...Northeast winds 5 to 10 knots. Waves 1 foot or
 less. Protected waters a light chop. 
-.FRIDAY...East winds 5 to 10 knots, becoming north in the
-afternoon. Waves 1 foot or less. Protected waters a light chop. 
-.FRIDAY NIGHT...North winds 5 to 10 knots. Waves 1 foot or less.
-Protected waters a light chop.
+.FRIDAY...East winds 5 to 10 knots. Waves 1 foot or less.
+Protected waters a light chop. 
+.FRIDAY NIGHT...North winds around 5 knots. Waves 1 foot or less.
+Protected waters smooth. 
+.SATURDAY...Northeast winds 5 to 10 knots. Waves 1 foot or less.
+Protected waters a light chop. 
+.SATURDAY NIGHT...Northeast winds 5 to 10 knots, becoming east
+10 to 15 knots after midnight. Waves 1 foot or less, then 1 to
+2 feet after midnight. Protected waters a moderate chop.
 
 $$
