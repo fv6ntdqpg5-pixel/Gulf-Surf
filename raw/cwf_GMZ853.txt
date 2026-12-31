@@ -1,14 +1,9 @@
-GMZ853-010415-
+GMZ853-010815-
 Coastal waters from Englewood to Tarpon Springs FL out 20 NM-
-1034 AM EST Thu Dec 31 2026
+212 PM EST Thu Dec 31 2026
 
-...Small Craft Exercise Caution...
-
-.REST OF TODAY...North winds 15 to 20 knots. Seas 2 to 3 feet.
-Wave Detail: North 3 feet at 5 seconds. Bay and inland waters
-choppy. 
-.TONIGHT...Northeast winds around 15 knots. Seas 2 to 3 feet.
-Wave Detail: North 3 feet at 5 seconds. Bay and inland waters a
+.TONIGHT...Northeast winds 10 to 15 knots. Seas 2 to 3 feet. Wave
+Detail: North 3 feet at 5 seconds. Bay and inland waters a
 moderate chop. 
 .FRIDAY...Northeast winds 10 to 15 knots, becoming north 5 to
 10 knots in the afternoon. Seas around 2 feet. Wave Detail: North
@@ -16,19 +11,25 @@ moderate chop.
 .FRIDAY NIGHT...Northeast winds 5 to 10 knots. Seas 1 foot or
 less. Wave Detail: North 1 foot at 3 seconds. Bay and inland
 waters light chop. 
-.SATURDAY...Northeast winds 5 to 10 knots. Seas 1 foot or less.
-Wave Detail: North 1 foot at 3 seconds. Bay and inland waters
+.SATURDAY...Northeast winds 5 to 10 knots, becoming north in the
+afternoon. Seas 1 foot or less. Wave Detail: North 1 foot at
+3 seconds. Bay and inland waters light chop. 
+.SATURDAY NIGHT...Northeast winds 5 to 10 knots. Seas 1 foot or
+less. Wave Detail: North 1 foot at 2 seconds. Bay and inland
+waters light chop. 
+.SUNDAY...Northeast winds 5 to 10 knots. Seas 1 foot or less.
+Wave Detail: Northeast 1 foot at 2 seconds. Bay and inland waters
 light chop. 
-.SATURDAY NIGHT...North winds 5 to 10 knots, becoming northeast
-after midnight. Seas 1 foot or less. Wave Detail: North 1 foot at
-2 seconds. Bay and inland waters light chop. 
-.SUNDAY...East winds 5 to 10 knots. Seas 1 foot or less. Bay and
-inland waters light chop. 
 .SUNDAY NIGHT...East winds 10 to 15 knots. Seas 1 foot or less,
 then around 2 feet after midnight. Bay and inland waters a
 moderate chop. 
 .MONDAY...East winds 10 to 15 knots, diminishing to 5 to 10 knots
-in the afternoon. Seas around 2 feet. Bay and inland waters a
-moderate chop.
+in the afternoon. Seas around 2 feet in the morning, then 1 foot
+or less. Bay and inland waters a moderate chop. 
+.MONDAY NIGHT...East winds 10 to 15 knots. Seas around 2 feet.
+Bay and inland waters a moderate chop. 
+.TUESDAY...East winds 10 to 15 knots, diminishing to 5 to
+10 knots in the afternoon. Seas around 2 feet. Bay and inland
+waters a moderate chop. Isolated showers in the afternoon.
 
 $$
